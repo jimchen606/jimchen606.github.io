@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>鍵靈外設 | 釋放指尖的靈魂</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">鍵靈<span>外設</span></div>
+        <nav>
+            <ul>
+                <li><a href="#home">首頁</a></li>
+                <li><a href="#keyboards">機械鍵盤</a></li>
+                <li><a href="#mice">電競滑鼠</a></li>
+                <li><a href="#mousepads">滑鼠墊</a></li>
+                <li><a href="#about">關於我們</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon" onclick="showCart()">
+            🛒 <span class="cart-count" id="cartCount">0</span>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <h1>精準操控，觸動靈魂</h1>
+        <p>鍵靈外設致力於為玩家打造極致的輸入體驗。無論是清脆的敲擊還是絲滑的移動，我們都追求完美。</p>
+        <button class="btn" onclick="scrollToProducts()">立即選購</button>
+    </section>
+
+    <h2 class="section-title"><span>熱門產品</span></h2>
+
+    <div class="products-grid" id="products-container">
+        <div class="product-card" id="keyboards">
+            <div class="product-img keyboard"><img src="./image/1.png" alt="靈獵 K64 Pro"></div>
+            <div class="product-info">
+                <span class="product-category">機械鍵盤</span>
+                <h3 class="product-title">靈獵 K64 Pro</h3>
+                <p class="product-price">NT$ 4,290</p>
+                <button class="btn-add" onclick="addToCart('靈獵 K64 Pro')">加入購物車</button>
+            </div>
+        </div>
+
+        <div class="product-card" id="mice">
+            <div class="product-img keyboard"><img src="./image/2.png" alt="幻影 M3 輕量化"></div>
+            <div class="product-info">
+                <span class="product-category">無線滑鼠</span>
+                <h3 class="product-title">幻影 M3 輕量化</h3>
+                <p class="product-price">NT$ 2,890</p>
+                <button class="btn-add" onclick="addToCart('幻影 M3 輕量化')">加入購物車</button>
+            </div>
+        </div>
+
+        <div class="product-card" id="mousepads">
+            <div class="product-img pad"><img src="./image/3.png" alt="極光玻璃滑鼠墊"></div>
+            <div class="product-info">
+                <span class="product-category">滑鼠墊</span>
+                <h3 class="product-title">極光玻璃滑鼠墊</h3>
+                <p class="product-price">NT$ 1990</p>
+                <button class="btn-add" onclick="addToCart('極光玻璃滑鼠墊')">加入購物車</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-img keyboard"><img src="./image/4.png" alt="光透軸體套裝"></div>
+            <div class="product-info">
+                <span class="product-category">客製化套件</span>
+                <h3 class="product-title">光透軸體套裝 (68顆)</h3>
+                <p class="product-price">NT$ 990</p>
+                <button class="btn-add" onclick="addToCart('靜謐軸體套裝')">加入購物車</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div class="product-img keyboard"><img src="./image/5.png" alt="水泥灰改裝外殼"></div>
+            <div class="product-info">
+                <span class="product-category">客製化套件</span>
+                <h3 class="product-title">水泥灰改裝外殼</h3>
+                <p class="product-price">NT$ 2190</p>
+                <button class="btn-add" onclick="addToCart('水泥灰改裝外殼')">加入購物車</button>
+            </div>
+        </div>
+    </div>
+
+    <section id="about" class="about">
+        <h2>關於 鍵靈外設</h2>
+        <p style="margin-top: 1rem; color: #aaa; max-width: 700px; margin-left: auto; margin-right: auto;">
+            成立於 2026 年，鍵靈外設 (Key Spirit) 相信每一個外設都有它的靈魂。我們專注於手感調教、聲音優化與人體工學設計，
+            旨在連接玩家與虛擬世界，讓每一次操作都成為享受。
+        </p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 鍵靈外設 Key Spirit Peripherals. All Rights Reserved.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
